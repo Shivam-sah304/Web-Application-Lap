@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+section {
+    margin-bottom: 3px;
+}
+
+header {
+    background-color: #172554;
+    padding: 15px 20%;
+}
+
+.logo {
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25%;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-width: bold;
+}
+
+.nav-links a:hover {
+    color: #60a5fa;
+
+}
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 70px 8%;
+    min-height: 200px;
+    margin-bottom: 0%;
+}
+
+.hero-content {
+    max-height: 500px;
+
+}
+
+.hero-content h1 {
+    font-size: 38px;
+
+}
+
+.hero-content span {
+    color: 256fa;
+
+}
+
+.hero-content p {
+    font-size: 25px;
+}
+
+.hero-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: covor;
+    border-radius: 55%;
+
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 22px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+
+}
+
+.btn:hover {
+    background-color: #172554;
+}
+
+.about {
+    margin-top: 0%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5px 8%;
+    min-height: 200px;
+    margin-left: 0%;
+    margin-bottom: 0%;
+}
+
+.about-content {
+    max-width: 100%;
+    margin-left: 0%;
+}
+
+
+.about h2 {
+    color: blue;
+    font-size: 30px;
+}
+
+.about p {
+    font-size: 25px;
+    color: black;
+}
+
+.skills {
+
+    justify-content: space-around;
+    margin: 5% 10%;
+    padding: 10px 8%;
+    min-height: 200px;
+}
+
+.skills-containers {
+
+    background-color: lightblue;
+    width: 100%;
+    min-height: 250px;
+    padding: 30px 8%;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.skills-containers h2 {
+    color: 8B27F5;
+    text-align: center;
+    font-size: 30px;
+}
+
+.design {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.design article {
+    justify-content: space-around;
+    width: 30%;
+    background-color: white;
+    min-height: 150px;
+    padding: 60px;
+    border-radius: 10px;
+    margin: 40px;
+}
+
+.design h3 {
+    color: blue;
+
+    font-size: 30px;
+}
+
+
+.project {
+
+    justify-content: space-around;
+    margin: 5% 10%;
+    padding: 70px 8%;
+    min-height: 400px;
+}
+
+.project-containers {
+
+    background-color: lightblue;
+    width: 100%;
+    min-height: 250px;
+    padding: 30px 8%;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.project-containers h2 {
+    color: 8B27F5;
+    text-align: center;
+    font-size: 30px;
+}
+
+.design1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.design1 article {
+    justify-content: space-around;
+    width: 35%;
+    background-color: white;
+    min-height: 150px;
+    padding: 60px;
+    border-radius: 10px;
+    margin: 40px;
+}
+
+.design1 h3 {
+    color: blue;
+
+    font-size: 30px;
+}
+
+.design1 p {
+    font-size: 22px;
+    /* white-space: pre-wrap; */
+}
+
+.contact {
+    margin: 5% 10%;
+    padding: 70px 8%;
+}
+
+.contact-container {
+    background-color: lightblue;
+
+    width: 100%;
+    min-height: 400px;
+    padding: 0;
+    border-radius: 10px 10px 0 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.contact-container h3 {
+    font-size: 30px;
+    color: blue;
+    margin: 0 0 10px 0;
+}
+
+.contact-container p {
+    white-space: pre-wrap;
+    font-size: 25px;
+    margin: 0;
+}
+
+.footer {
+    width: 100%;
+    min-height: 80px;
+    background-color: #172554;
+    border-radius: 0 0 10px 10px;
+    box-sizing: border-box;
+    margin-top: auto;
+}
+
+.footer p {
+    color: white;
+    font-size: 25px;
+    text-align: center;
+}
